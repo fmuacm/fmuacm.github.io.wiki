@@ -65,7 +65,7 @@ Further Reading
 
 I have found `Go By Example`_ really helpful when trying to figure out the proper syntax for certain tasks.
 
-There are a lot of videos on youtube with a few tutorials of GoLang! This `Youtube GoLang Playlist` seems to cover most of GoLang.
+There are a lot of videos on youtube with a few tutorials of GoLang! This `Youtube GoLang Playlist`_ seems to cover most of GoLang.
 
 .. _GoLang Install Docs: https://golang.org/doc/install
 .. _GoLang Workspace: https://golang.org/doc/code.html#Workspaces
